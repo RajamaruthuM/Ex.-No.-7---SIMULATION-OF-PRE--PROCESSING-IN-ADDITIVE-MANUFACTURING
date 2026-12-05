@@ -47,7 +47,7 @@ PROCESSING IN ADDITIVE MANUFACTURING
 <img width="764" height="707" alt="image" src="https://github.com/user-attachments/assets/9528f490-ea11-4869-b542-e852a5ad0155" />
 
 
-### Name: RAJAMARUHTU M
+### Name: RAJAMARUTHU M
 ### Register Number: 26014342
 
 ## Result: 
